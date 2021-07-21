@@ -1,6 +1,6 @@
 Welcome to the AWSSetup wiki!
 
-영상기록 1~2분 내외, 소리없음, 해상도 2560x1440
+영상기록 1~2분 내외, 소리없음, 녹화해상도 2560x1440
 
 [0. 빠른 html 코드 확인](http://mupler.synology.me:5000/sharing/2XyVNLxfK)
 
