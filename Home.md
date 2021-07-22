@@ -9,3 +9,5 @@ Welcome to the AWSSetup wiki!
 [2. 빠른 css 코드 확인](http://mupler.synology.me:5000/sharing/iVDANMsxs)
 
 [3. 빠른 bootstrap 적용](http://mupler.synology.me:5000/sharing/8tbXTmEF8)
+
+[4. 빠른 three.js 적용](http://mupler.synology.me:5000/sharing/kUNazlnGz)
